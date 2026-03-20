@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chai Tailwind</title>
+  </head>
+
+  <body class="chai-bg-black chai-text-white chai-m-0 chai-p-0">
+    <!-- ================= HEADER ================= -->
+    <header
+      class="chai-bg-orange chai-text-white chai-p-10 chai-flex chai-justify-between chai-items-center chai-br-10"
+    >
+      <h1 class="chai-text-lg chai-font-bold">Chai Tailwind</h1>
+
+      <nav class="chai-flex">
+        <span class="chai-m-10">Home</span>
+        <span class="chai-m-10">About</span>
+        <span class="chai-m-10">Contact</span>
+      </nav>
+    </header>
+
+    <!-- ================= MAIN ================= -->
+    <main>
+      <section class="chai-p-20 chai-text-center chai-m-25">
+        <p class="chai-text-white chai-text-xl chai-m-10">
+          Introducing ChaiTailwind
+        </p>
+
+        <h1 class="chai-text-2xl chai-font-bold chai-m-10">
+          Its just proof of concept
+        </h1>
+
+        <p class="chai-text-white chai-m-10">
+          “This is the real power of the Web Cohort — deep learning that enables
+          you to build anything. Big thanks to @chaicode for making this journey
+          even better.”
+        </p>
+
+        <div class="chai-flex chai-justify-center chai-gap-20 chai-m-20">
+          <button
+            class="chai-bg-blue chai-text-white chai-p-10 chai-rounded-md"
+          >
+            Get Started
+          </button>
+
+          <button class="chai-border chai-text-black chai-p-10 chai-rounded-md">
+            View Docs
+          </button>
+        </div>
+      </section>
+
+      <!-- GRID SECTION -->
+      <section class="chai-m-20">
+        <h2 class="chai-text-2xl chai-font-bold chai-text-center chai-m-20">
+          Our Features
+        </h2>
+
+        <div class="chai-grid chai-grid-cols-3 chai-gap-20">
+          <!-- Card 1 -->
+          <article
+            class="chai-bg-gray chai-border chai-rounded-lg chai-p-10 chai-text-center"
+          >
+            <h3 class="chai-text-lg chai-font-bold chai-m-10">Fast</h3>
+            <p class="chai-text-gray chai-m-5">
+              Lightweight and efficient runtime styling.
+            </p>
+          </article>
+
+          <!-- Card 2 -->
+          <article
+            class="chai-bg-gray chai-border chai-rounded-lg chai-p-10 chai-text-center"
+          >
+            <h3 class="chai-text-lg chai-font-bold chai-m-10">Flexible</h3>
+            <p class="chai-text-gray chai-m-5">
+              Easily extend utilities and design system.
+            </p>
+          </article>
+
+          <!-- Card 3 -->
+          <article
+            class="chai-bg-gray chai-border chai-rounded-lg chai-p-10 chai-text-center"
+          >
+            <h3 class="chai-text-lg chai-font-bold chai-m-10">Custom</h3>
+            <p class="chai-text-gray chai-m-5">
+              Build your own styling rules from scratch.
+            </p>
+          </article>
+
+          <!-- Card 4 -->
+          <article
+            class="chai-bg-gray chai-border chai-rounded-lg chai-p-10 chai-text-center"
+          >
+            <h3 class="chai-text-lg chai-font-bold chai-m-10">Grid Support</h3>
+            <p class="chai-text-gray chai-m-5">
+              Create layouts using grid utilities.
+            </p>
+          </article>
+
+          <!-- Card 5 -->
+          <article
+            class="chai-bg-gray chai-border chai-rounded-lg chai-p-10 chai-text-center"
+          >
+            <h3 class="chai-text-lg chai-font-bold chai-m-10">Reusable</h3>
+            <p class="chai-text-gray chai-m-5">
+              Utility classes reduce repetition.
+            </p>
+          </article>
+
+          <!-- Card 6 -->
+          <article
+            class="chai-bg-gray chai-border chai-rounded-lg chai-p-10 chai-text-center"
+          >
+            <h3 class="chai-text-lg chai-font-bold chai-m-10">Scalable</h3>
+            <p class="chai-text-gray chai-m-5">
+              Easily scale to large applications.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="chai-m-25">
+        <h2 class="chai-text-xl chai-font-bold chai-text-center chai-m-20">
+          How It Works
+        </h2>
+
+        <div class="chai-grid chai-grid-cols-3 chai-gap-20">
+          <!-- Step 1 -->
+          <div
+            class="chai-bg-gray chai-border chai-rounded-lg chai-p-15 chai-text-center"
+          >
+            <div class="chai-text-2xl chai-font-bold chai-m-10">1</div>
+            <h3 class="chai-text-lg chai-font-bold chai-m-10">Scan DOM</h3>
+            <p class="chai-text-gray chai-m-5">
+              Reads all chai-* classes from the DOM elements.
+            </p>
+          </div>
+
+          <!-- Step 2 -->
+          <div
+            class="chai-bg-gray chai-border chai-rounded-lg chai-p-15 chai-text-center"
+          >
+            <div class="chai-text-2xl chai-font-bold chai-m-10">2</div>
+            <h3 class="chai-text-lg chai-font-bold chai-m-10">Parse Classes</h3>
+            <p class="chai-text-gray chai-m-5">
+              Converts utility classes into JavaScript style objects.
+            </p>
+          </div>
+
+          <!-- Step 3 -->
+          <div
+            class="chai-bg-gray chai-border chai-rounded-lg chai-p-15 chai-text-center"
+          >
+            <div class="chai-text-2xl chai-font-bold chai-m-10">3</div>
+            <h3 class="chai-text-lg chai-font-bold chai-m-10">Apply Styles</h3>
+            <p class="chai-text-gray chai-m-5">
+              Applies styles directly to elements at runtime.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+      <div
+        class="chai-bg-orange chai-text-white chai-text-center chai-p-10 chai-h-150 chai-flex chai-justify-center chai-items-center chai-br-10"
+      >
+        <h2>Web dev cohort© 2026 Chai Tailwind</h2>
+      </div>
+    </footer>
+
+    <script src="main.js" type="module"></script>
+  </body>
+</html>
